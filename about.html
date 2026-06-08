@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - RenzScents Taiwan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar" data-testid="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo" data-testid="logo">RenzScents</a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link" data-testid="nav-home" data-lang-en="Home" data-lang-zh="首頁">Home</a></li>
+        <li><a href="shop.html" class="nav-link" data-testid="nav-shop" data-lang-en="Shop" data-lang-zh="商品">Shop</a></li>
+        <li><a href="about.html" class="nav-link" data-testid="nav-about" data-lang-en="Brand" data-lang-zh="品牌">Brand</a></li>
+        <li><a href="account.html" class="nav-link" data-testid="nav-account" data-lang-en="Account" data-lang-zh="帳戶">Account</a></li>
+        <li>
+          <div class="user-badge" data-testid="user-badge">
+            <span data-lang-en="Logged in as:" data-lang-zh="已登入：">Logged in as:</span>
+            <strong>Tester Dummy</strong>
+          </div>
+        </li>
+        <li><button class="lang-toggle" id="lang-toggle" onclick="toggleLanguage()" data-testid="lang-toggle">EN</button></li>
+        <li>
+          <a href="cart.html" class="cart-icon-wrapper" data-testid="cart-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M9 2L9 6M15 2L15 6M7 8L17 8L16 20H8L7 8Z"/>
+            </svg>
+            <span class="cart-badge" id="cart-badge" data-testid="cart-badge">0</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="section" data-testid="about-section">
+    <h1 class="section-title" data-testid="about-title" data-lang-en="Our Story" data-lang-zh="我們的故事">Our Story</h1>
+    <div class="brand-story">
+      <img src="images/brand_story.png" alt="RenzScents Brand" class="brand-image" data-testid="brand-image" />
+      <div class="brand-text">
+        <h2 data-testid="brand-tagline" data-lang-en="The Essence of Elegance" data-lang-zh="雅緻之髓">The Essence of Elegance</h2>
+        <p data-lang-en="Founded in 2024 in the heart of Taipei, RenzScents emerged from a passion for creating perfumes that transcend trends. Each fragrance is meticulously crafted in our Xinyi district atelier, using rare ingredients sourced from sustainable suppliers around the world." data-lang-zh="2024 年創立於臺北市中心，RenzScents 源於對創造超越潮流香水的熱情。每款香水都在我們的信義區工作室中精心調製，採用來自全球永續供應商的珍稀原料。">Founded in 2024 in the heart of Taipei, RenzScents emerged from a passion for creating perfumes that transcend trends.</p>
+        <p data-lang-en="Our philosophy is simple: less is more. We believe in the power of a single scent to transform your day. Each bottle represents months of refinement, combining traditional perfumery techniques with modern minimalist aesthetics — and proudly made in Taiwan." data-lang-zh="我們的理念很簡單：少即是多。我們相信一種香氣就能改變您的一天。每瓶香水都代表著數月的精煉，結合傳統調香技術與現代極簡美學——並驕傲地於臺灣製造。">Our philosophy is simple: less is more.</p>
+        <a href="shop.html" class="btn-primary" data-lang-en="Shop Now" data-lang-zh="立即選購">Shop Now</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background: var(--bg-soft); margin: 0; max-width: 100%; padding: 6rem 2rem;">
+    <div style="max-width: 1400px; margin: 0 auto;">
+      <h2 class="section-title" data-lang-en="Our Values" data-lang-zh="我們的價值">Our Values</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; margin-top: 3rem;">
+        <div style="background: white; padding: 2rem; border-radius: 8px; border: 1px solid var(--color-border);" data-testid="value-quality">
+          <h3 style="font-size: 1.75rem; margin-bottom: 1rem;" data-lang-en="Quality" data-lang-zh="品質">Quality</h3>
+          <p data-lang-en="We use only the finest natural ingredients, ethically sourced from sustainable suppliers across Asia and Europe." data-lang-zh="我們只使用最優質的天然原料，來自亞洲與歐洲永續供應商的道德採購。">We use only the finest natural ingredients, ethically sourced from sustainable suppliers across Asia and Europe.</p>
+        </div>
+        <div style="background: white; padding: 2rem; border-radius: 8px; border: 1px solid var(--color-border);" data-testid="value-craftsmanship">
+          <h3 style="font-size: 1.75rem; margin-bottom: 1rem;" data-lang-en="Craftsmanship" data-lang-zh="工藝">Craftsmanship</h3>
+          <p data-lang-en="Every fragrance is hand-blended in our Taipei atelier by master perfumers with decades of experience." data-lang-zh="每款香水都在我們的臺北工作室中，由擁有數十年經驗的調香大師手工調配。">Every fragrance is hand-blended in our Taipei atelier by master perfumers with decades of experience.</p>
+        </div>
+        <div style="background: white; padding: 2rem; border-radius: 8px; border: 1px solid var(--color-border);" data-testid="value-sustainability">
+          <h3 style="font-size: 1.75rem; margin-bottom: 1rem;" data-lang-en="Sustainability" data-lang-zh="永續性">Sustainability</h3>
+          <p data-lang-en="Our bottles are made from recycled glass sourced locally, and our packaging is 100% biodegradable." data-lang-zh="我們的瓶子由本地採購的回收玻璃製成，包裝 100% 可生物降解。">Our bottles are made from recycled glass sourced locally, and our packaging is 100% biodegradable.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" data-testid="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>RenzScents</h4>
+        <p data-lang-en="Crafting timeless fragrances. Based in Taipei, Taiwan." data-lang-zh="打造永恆香氛。源自臺灣臺北。">Crafting timeless fragrances. Based in Taipei, Taiwan.</p>
+      </div>
+      <div class="footer-section">
+        <h4 data-lang-en="Shop" data-lang-zh="商品">Shop</h4>
+        <div class="footer-links">
+          <a href="shop.html" data-lang-en="All Perfumes" data-lang-zh="所有香水">All Perfumes</a>
+          <a href="shop.html" data-lang-en="Limited Edition" data-lang-zh="限量版">Limited Edition</a>
+          <a href="account.html" data-lang-en="My Account" data-lang-zh="我的帳戶">My Account</a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h4 data-lang-en="Customer Service" data-lang-zh="客戶服務">Customer Service</h4>
+        <div class="footer-links">
+          <a href="#" data-lang-en="FAQ" data-lang-zh="常見問題">FAQ</a>
+          <a href="#" data-lang-en="Shipping (Taiwan)" data-lang-zh="運送（臺灣）">Shipping (Taiwan)</a>
+          <a href="#" data-lang-en="Returns" data-lang-zh="退貨政策">Returns</a>
+          <a href="#" data-lang-en="+886-2-2345-6789" data-lang-zh="+886-2-2345-6789">+886-2-2345-6789</a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h4 data-lang-en="Payment & Shipping" data-lang-zh="付款與配送">Payment & Shipping</h4>
+        <p data-lang-en="Visa, Mastercard, JCB, LINE Pay. T-Cat Express & 7-ELEVEN pickup." data-lang-zh="Visa、Mastercard、JCB、LINE Pay。黑貓宅急便與 7-ELEVEN 取貨。">Visa, Mastercard, JCB, LINE Pay. T-Cat Express & 7-ELEVEN pickup.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 RenzScents Taiwan. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

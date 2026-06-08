@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop - RenzScents Taiwan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar" data-testid="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo" data-testid="logo">RenzScents</a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link" data-testid="nav-home" data-lang-en="Home" data-lang-zh="首頁">Home</a></li>
+        <li><a href="shop.html" class="nav-link" data-testid="nav-shop" data-lang-en="Shop" data-lang-zh="商品">Shop</a></li>
+        <li><a href="about.html" class="nav-link" data-testid="nav-about" data-lang-en="Brand" data-lang-zh="品牌">Brand</a></li>
+        <li><a href="account.html" class="nav-link" data-testid="nav-account" data-lang-en="Account" data-lang-zh="帳戶">Account</a></li>
+        <li>
+          <div class="user-badge" data-testid="user-badge">
+            <span data-lang-en="Logged in as:" data-lang-zh="已登入：">Logged in as:</span>
+            <strong>Tester Dummy</strong>
+          </div>
+        </li>
+        <li><button class="lang-toggle" id="lang-toggle" onclick="toggleLanguage()" data-testid="lang-toggle">EN</button></li>
+        <li>
+          <a href="cart.html" class="cart-icon-wrapper" data-testid="cart-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M9 2L9 6M15 2L15 6M7 8L17 8L16 20H8L7 8Z"/>
+            </svg>
+            <span class="cart-badge" id="cart-badge" data-testid="cart-badge">0</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="section" data-testid="shop-section">
+    <h1 class="section-title" data-lang-en="Our Complete Collection" data-lang-zh="完整系列">Our Complete Collection</h1>
+    <p class="section-subtitle" data-lang-en="Explore all our exquisite fragrances. Click any product to discover its full story." data-lang-zh="探索我們所有精緻香水。點擊任何商品以了解完整故事。">Explore all our exquisite fragrances. Click any product to discover its full story.</p>
+    <div class="products-grid" id="all-products" data-testid="all-products-grid"></div>
+  </section>
+
+  <footer class="footer" data-testid="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>RenzScents</h4>
+        <p data-lang-en="Crafting timeless fragrances. Based in Taipei, Taiwan." data-lang-zh="打造永恆香氛。源自臺灣臺北。">Crafting timeless fragrances. Based in Taipei, Taiwan.</p>
+      </div>
+      <div class="footer-section">
+        <h4 data-lang-en="Shop" data-lang-zh="商品">Shop</h4>
+        <div class="footer-links">
+          <a href="shop.html" data-lang-en="All Perfumes" data-lang-zh="所有香水">All Perfumes</a>
+          <a href="shop.html" data-lang-en="Limited Edition" data-lang-zh="限量版">Limited Edition</a>
+          <a href="account.html" data-lang-en="My Account" data-lang-zh="我的帳戶">My Account</a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h4 data-lang-en="Customer Service" data-lang-zh="客戶服務">Customer Service</h4>
+        <div class="footer-links">
+          <a href="#" data-lang-en="FAQ" data-lang-zh="常見問題">FAQ</a>
+          <a href="#" data-lang-en="Shipping (Taiwan)" data-lang-zh="運送（臺灣）">Shipping (Taiwan)</a>
+          <a href="#" data-lang-en="Returns" data-lang-zh="退貨政策">Returns</a>
+          <a href="#" data-lang-en="+886-2-2345-6789" data-lang-zh="+886-2-2345-6789">+886-2-2345-6789</a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h4 data-lang-en="Payment & Shipping" data-lang-zh="付款與配送">Payment & Shipping</h4>
+        <p data-lang-en="Visa, Mastercard, JCB, LINE Pay. T-Cat Express & 7-ELEVEN pickup." data-lang-zh="Visa、Mastercard、JCB、LINE Pay。黑貓宅急便與 7-ELEVEN 取貨。">Visa, Mastercard, JCB, LINE Pay. T-Cat Express & 7-ELEVEN pickup.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 RenzScents Taiwan. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

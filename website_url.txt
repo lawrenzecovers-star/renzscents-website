@@ -1,0 +1,29 @@
+RenzScents - Luxury Perfume Showcase Website
+
+Website URL: http://www.renzscents.local
+
+This is a standalone HTML website that can be hosted on any web server or opened directly in a browser.
+
+To view the website:
+1. Extract all files from the zip
+2. Open index.html in your web browser
+3. Navigate through the pages using the menu
+
+All pages:
+- Home: index.html
+- Shop: shop.html
+- Brand Story: about.html
+- Shopping Cart: cart.html
+
+Features:
+- Bilingual support (EN/ZH)
+- Shopping cart functionality
+- Pre-logged in dummy account (Tester Dummy)
+- 10 luxury perfumes (including 3 limited editions)
+- Full checkout flow with payment details
+- Responsive design
+
+Test Account:
+Name: Tester Dummy
+Email: tester@renzscents.com
+Payment: Visa ending in 4242

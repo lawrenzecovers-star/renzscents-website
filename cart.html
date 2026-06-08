@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart - RenzScents Taiwan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar" data-testid="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo" data-testid="logo">RenzScents</a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link" data-testid="nav-home" data-lang-en="Home" data-lang-zh="首頁">Home</a></li>
+        <li><a href="shop.html" class="nav-link" data-testid="nav-shop" data-lang-en="Shop" data-lang-zh="商品">Shop</a></li>
+        <li><a href="about.html" class="nav-link" data-testid="nav-about" data-lang-en="Brand" data-lang-zh="品牌">Brand</a></li>
+        <li><a href="account.html" class="nav-link" data-testid="nav-account" data-lang-en="Account" data-lang-zh="帳戶">Account</a></li>
+        <li>
+          <div class="user-badge" data-testid="user-badge">
+            <span data-lang-en="Logged in as:" data-lang-zh="已登入：">Logged in as:</span>
+            <strong>Tester Dummy</strong>
+          </div>
+        </li>
+        <li><button class="lang-toggle" id="lang-toggle" onclick="toggleLanguage()" data-testid="lang-toggle">EN</button></li>
+        <li>
+          <a href="cart.html" class="cart-icon-wrapper" data-testid="cart-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M9 2L9 6M15 2L15 6M7 8L17 8L16 20H8L7 8Z"/>
+            </svg>
+            <span class="cart-badge" id="cart-badge" data-testid="cart-badge">0</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="cart-container">
+    <div id="cart-section" data-testid="cart-section">
+      <h1 class="section-title" data-testid="cart-title" data-lang-en="Shopping Cart" data-lang-zh="購物車">Shopping Cart</h1>
+
+      <div id="empty-cart" class="empty-cart" style="display: none;" data-testid="empty-cart">
+        <h2 data-lang-en="Your cart is empty" data-lang-zh="您的購物車是空的">Your cart is empty</h2>
+        <a href="shop.html" class="btn-primary" style="margin-top: 2rem;" data-lang-en="Continue Shopping" data-lang-zh="繼續購物">Continue Shopping</a>
+      </div>
+
+      <div id="cart-content" class="cart-layout" data-testid="cart-content">
+        <div>
+          <div class="cart-items" id="cart-items" data-testid="cart-items-list"></div>
+          <a href="shop.html" class="btn-secondary" style="margin-top: 2rem; display: inline-block; text-align: center; max-width: 250px;" data-testid="continue-shopping" data-lang-en="Continue Shopping" data-lang-zh="繼續購物">Continue Shopping</a>
+        </div>
+
+        <div class="cart-summary" data-testid="cart-summary">
+          <h3 data-lang-en="Order Summary" data-lang-zh="訂單摘要">Order Summary</h3>
+          <div class="summary-row">
+            <span data-lang-en="Subtotal" data-lang-zh="小計">Subtotal</span>
+            <span id="cart-subtotal" data-testid="cart-subtotal">NT$ 0</span>
+          </div>
+          <div class="summary-row">
+            <span data-lang-en="Shipping (Taiwan)" data-lang-zh="運費（臺灣）">Shipping (Taiwan)</span>
+            <span id="cart-shipping" data-testid="cart-shipping">NT$ 0</span>
+          </div>
+          <div class="summary-row total">
+            <span data-lang-en="Total" data-lang-zh="總計">Total</span>
+            <span id="cart-total" data-testid="cart-total">NT$ 0</span>
+          </div>
+          <button class="btn-checkout" onclick="proceedToCheckout()" data-testid="checkout-btn" data-lang-en="Proceed to Checkout" data-lang-zh="前往結帳">Proceed to Checkout</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="checkout-section" class="checkout-section" data-testid="checkout-section">
+      <div class="checkout-container">
+        <h2 data-testid="checkout-title" data-lang-en="Checkout" data-lang-zh="結帳">Checkout</h2>
+
+        <h3 data-lang-en="Shipping Information" data-lang-zh="運送資訊">Shipping Information</h3>
+        <div class="user-details" data-testid="user-details">
+          <div class="detail-row">
+            <span class="detail-label" data-lang-en="Name:" data-lang-zh="姓名：">Name:</span>
+            <strong id="user-name" data-testid="checkout-user-name">Tester Dummy</strong>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label" data-lang-en="Email:" data-lang-zh="電子郵件：">Email:</span>
+            <strong id="user-email" data-testid="checkout-user-email">tester@renzscents.com</strong>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label" data-lang-en="Phone:" data-lang-zh="電話：">Phone:</span>
+            <strong id="user-phone" data-testid="checkout-user-phone">+886 912-345-678</strong>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label" data-lang-en="Address:" data-lang-zh="地址：">Address:</span>
+            <strong id="user-address" data-testid="checkout-user-address" style="max-width: 60%;">Taipei, Taiwan</strong>
+          </div>
+        </div>
+
+        <h3 data-lang-en="Payment Information" data-lang-zh="付款資訊">Payment Information</h3>
+        <div class="payment-details" data-testid="payment-details">
+          <div class="detail-row">
+            <span class="detail-label" data-lang-en="Payment Method:" data-lang-zh="付款方式：">Payment Method:</span>
+            <strong id="user-payment" data-testid="checkout-payment-method">Visa ending in 4242</strong>
+          </div>
+        </div>
+
+        <h3 data-lang-en="Order Summary" data-lang-zh="訂單摘要">Order Summary</h3>
+        <div class="user-details" data-testid="checkout-summary">
+          <div class="detail-row">
+            <span class="detail-label" data-lang-en="Subtotal:" data-lang-zh="小計：">Subtotal:</span>
+            <strong id="checkout-subtotal" data-testid="checkout-subtotal">NT$ 0</strong>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label" data-lang-en="Shipping:" data-lang-zh="運費：">Shipping:</span>
+            <strong id="checkout-shipping" data-testid="checkout-shipping">NT$ 0</strong>
+          </div>
+          <div class="detail-row" style="font-size: 1.25rem; margin-top: 1rem; padding-top: 1rem; border-top: 2px solid var(--color-border);">
+            <span data-lang-en="Total:" data-lang-zh="總計：">Total:</span>
+            <strong id="checkout-total" data-testid="checkout-total">NT$ 0</strong>
+          </div>
+        </div>
+
+        <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-top: 1rem;" data-lang-en="Upon confirmation, a tracking number will be generated and visible in your Account page." data-lang-zh="確認訂單後，將自動產生追蹤號碼並顯示於您的「帳戶」頁面。">Upon confirmation, a tracking number will be generated and visible in your Account page.</p>
+
+        <div class="btn-group">
+          <button class="btn-secondary" onclick="backToCart()" data-testid="back-to-cart-btn" data-lang-en="Back to Cart" data-lang-zh="返回購物車">Back to Cart</button>
+          <button class="btn-confirm" onclick="confirmPurchase()" data-testid="confirm-purchase-btn" data-lang-en="Confirm Purchase" data-lang-zh="確認購買">Confirm Purchase</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer" data-testid="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>RenzScents</h4>
+        <p data-lang-en="Crafting timeless fragrances. Based in Taipei, Taiwan." data-lang-zh="打造永恆香氛。源自臺灣臺北。">Crafting timeless fragrances. Based in Taipei, Taiwan.</p>
+      </div>
+      <div class="footer-section">
+        <h4 data-lang-en="Shop" data-lang-zh="商品">Shop</h4>
+        <div class="footer-links">
+          <a href="shop.html" data-lang-en="All Perfumes" data-lang-zh="所有香水">All Perfumes</a>
+          <a href="account.html" data-lang-en="My Account" data-lang-zh="我的帳戶">My Account</a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h4 data-lang-en="Customer Service" data-lang-zh="客戶服務">Customer Service</h4>
+        <div class="footer-links">
+          <a href="#" data-lang-en="FAQ" data-lang-zh="常見問題">FAQ</a>
+          <a href="#" data-lang-en="Shipping (Taiwan)" data-lang-zh="運送（臺灣）">Shipping (Taiwan)</a>
+          <a href="#" data-lang-en="+886-2-2345-6789" data-lang-zh="+886-2-2345-6789">+886-2-2345-6789</a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h4 data-lang-en="Payment & Shipping" data-lang-zh="付款與配送">Payment & Shipping</h4>
+        <p data-lang-en="Visa, Mastercard, JCB, LINE Pay. T-Cat Express & 7-ELEVEN pickup." data-lang-zh="Visa、Mastercard、JCB、LINE Pay。黑貓宅急便與 7-ELEVEN 取貨。">Visa, Mastercard, JCB, LINE Pay. T-Cat Express & 7-ELEVEN pickup.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 RenzScents Taiwan. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+  <script>
+    function updateCheckoutSummary() {
+      const subtotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+      const shipping = subtotal >= 3000 ? 0 : 150;
+      const total = subtotal + shipping;
+      const set = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+      set('checkout-subtotal', `NT$ ${subtotal.toLocaleString()}`);
+      set('checkout-shipping', shipping === 0 ? (currentLang === 'en' ? 'FREE' : '免運') : `NT$ ${shipping}`);
+      set('checkout-total', `NT$ ${total.toLocaleString()}`);
+    }
+    const _proceed = proceedToCheckout;
+    proceedToCheckout = function() { _proceed(); updateCheckoutSummary(); };
+  </script>
+</body>
+</html>
